@@ -1,0 +1,17 @@
+lado,NPS_in,L_recta_m,sum_Le_m,L_total_m,Le_adicional_si_tees_en_ramal_m
+succion,16,4.58,38.1,42.68,76.2
+succion,14,9.78,9.33,19.12,0.0
+succion,6,4.42,12.33,16.75,0.0
+succion,4,0.3,0.0,0.3,0.0
+descarga,12,12.91,25.77,38.68,12.13
+descarga,8,5.01,3.24,8.25,0.0
+descarga,4,28.6,151.51,180.1,0.0
+descarga,3,5.78,9.5,15.29,0.0
+descarga,2,0.74,2.39,3.13,0.0
+red_exterior,16,1.54,0.0,1.54,0.0
+red_exterior,12,125.05,78.83,203.88,24.26
+red_exterior,8,13.83,101.35,115.18,16.22
+red_exterior,6,62.06,150.56,212.61,18.49
+red_exterior,4,7.64,22.81,30.45,0.0
+red_exterior,3,1.44,0.0,1.44,0.0
+red_exterior,2,0.17,0.73,0.91,0.0

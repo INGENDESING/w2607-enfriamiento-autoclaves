@@ -141,3 +141,16 @@ dialog?.addEventListener('close', () => {
 });
 
 document.querySelector('#print-page')?.addEventListener('click', () => window.print());
+
+// --- Filtro de equipos (generado por gen_secciones_portal.py) ---
+const eqButtons = [...document.querySelectorAll('.eq-filter')];
+const eqCards = [...document.querySelectorAll('.eq-card')];
+const eqStatus = document.querySelector('#eq-status');
+eqButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const f = button.dataset.eqFilter;
+    eqButtons.forEach(b => { const s = b === button; b.classList.toggle('active', s); b.setAttribute('aria-pressed', String(s)); });
+    eqCards.forEach(card => { card.hidden = f !== 'all' && card.dataset.eq !== f; });
+    if (eqStatus) eqStatus.textContent = `${eqCards.filter(c => !c.hidden).length} equipos visibles`;
+  });
+});

@@ -1,0 +1,81 @@
+escenario,bomba,grupo,f_Hz,H_cabezal_m,Q_m3h,estado,eta_bomba,P2_kW,P_el_kW,motor_kW,sobrecarga_motor,NPSHr_m,v_ramal_desc_m_s,hf_ramal_m
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-001,A,49.0,47.95,116.1,EN CURVA,0.685,24.4,25.9,55.0,no,3.16,3.92,2.67
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-003,A,49.0,47.95,116.1,EN CURVA,0.685,24.4,25.9,55.0,no,3.16,3.92,2.67
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-008,A,49.0,47.95,116.1,EN CURVA,0.685,24.4,25.9,55.0,no,3.16,3.92,2.67
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-004 (3550 rpm),B,49.0,47.95,209.4,EN CURVA,0.825,40.6,43.7,37.3,SÍ,5.26,7.08,8.48
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-005,C,49.0,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-006,C,49.0,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-007,C,49.0,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-009,C,49.0,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal lectura 67,93 psi",P-004 (1750 rpm),B,49.0,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,2.2,2.3,37.3,no,,0.0,0.0
+"Individual 49 Hz, cabezal consigna 60 psi",P-001,A,49.0,42.35,161.4,EN CURVA,0.768,28.6,30.4,55.0,no,4.08,5.45,5.09
+"Individual 49 Hz, cabezal consigna 60 psi",P-003,A,49.0,42.35,161.4,EN CURVA,0.768,28.6,30.4,55.0,no,4.08,5.45,5.09
+"Individual 49 Hz, cabezal consigna 60 psi",P-008,A,49.0,42.35,161.4,EN CURVA,0.768,28.6,30.4,55.0,no,4.08,5.45,5.09
+"Individual 49 Hz, cabezal consigna 60 psi",P-004 (3550 rpm),B,49.0,42.35,233.9,EN CURVA,0.817,43.2,46.4,37.3,SÍ,6.34,7.9,10.54
+"Individual 49 Hz, cabezal consigna 60 psi",P-005,C,49.0,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal consigna 60 psi",P-006,C,49.0,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal consigna 60 psi",P-007,C,49.0,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal consigna 60 psi",P-009,C,49.0,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.6,4.0,15.0,no,,0.0,0.0
+"Individual 49 Hz, cabezal consigna 60 psi",P-004 (1750 rpm),B,49.0,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,2.2,2.3,37.3,no,,0.0,0.0
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-001,A,60.0,47.95,264.0,EN CURVA,0.764,60.1,63.8,55.0,SÍ,8.9,8.92,13.39
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-003,A,60.0,47.95,264.0,EN CURVA,0.764,60.1,63.8,55.0,SÍ,8.9,8.92,13.39
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-008,A,60.0,47.95,264.0,EN CURVA,0.764,60.1,63.8,55.0,SÍ,8.9,8.92,13.39
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-004 (3550 rpm),B,60.0,47.95,335.4,EN CURVA,0.766,85.6,92.1,37.3,SÍ,12.66,11.34,21.47
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-005,C,60.0,47.95,75.2,EN CURVA,0.712,14.9,16.3,15.0,no,9.67,2.54,1.15
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-006,C,60.0,47.95,75.2,EN CURVA,0.712,14.9,16.3,15.0,no,9.67,2.54,1.15
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-007,C,60.0,47.95,75.2,EN CURVA,0.712,14.9,16.3,15.0,no,9.67,2.54,1.15
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-009,C,60.0,47.95,75.2,EN CURVA,0.712,14.9,16.3,15.0,no,9.67,2.54,1.15
+"Individual 60 Hz, cabezal lectura 67,93 psi",P-004 (1750 rpm),B,60.0,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,4.0,4.3,37.3,no,,0.0,0.0
+"Individual 60 Hz, cabezal consigna 60 psi",P-001,A,60.0,42.35,280.7,EN CURVA,0.744,61.6,65.5,55.0,SÍ,9.78,9.49,15.11
+"Individual 60 Hz, cabezal consigna 60 psi",P-003,A,60.0,42.35,280.7,EN CURVA,0.744,61.6,65.5,55.0,SÍ,9.78,9.49,15.11
+"Individual 60 Hz, cabezal consigna 60 psi",P-008,A,60.0,42.35,280.7,EN CURVA,0.744,61.6,65.5,55.0,SÍ,9.78,9.49,15.11
+"Individual 60 Hz, cabezal consigna 60 psi",P-004 (3550 rpm),B,60.0,42.35,349.1,EN CURVA,0.742,87.1,93.6,37.3,SÍ,13.66,11.8,23.24
+"Individual 60 Hz, cabezal consigna 60 psi",P-005,C,60.0,42.35,78.4,FUERA DE CURVA (run-out),,15.2,16.7,15.0,SÍ,10.39,2.65,1.25
+"Individual 60 Hz, cabezal consigna 60 psi",P-006,C,60.0,42.35,78.4,FUERA DE CURVA (run-out),,15.2,16.7,15.0,SÍ,10.39,2.65,1.25
+"Individual 60 Hz, cabezal consigna 60 psi",P-007,C,60.0,42.35,78.4,FUERA DE CURVA (run-out),,15.2,16.7,15.0,SÍ,10.39,2.65,1.25
+"Individual 60 Hz, cabezal consigna 60 psi",P-009,C,60.0,42.35,78.4,FUERA DE CURVA (run-out),,15.2,16.7,15.0,SÍ,10.39,2.65,1.25
+"Individual 60 Hz, cabezal consigna 60 psi",P-004 (1750 rpm),B,60.0,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,4.0,4.3,37.3,no,,0.0,0.0
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-001,A,48.406751539838346,42.35,152.3,EN CURVA,0.76,26.9,28.6,55.0,no,3.81,5.15,4.54
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-003,A,48.406751539838346,42.35,152.3,EN CURVA,0.76,26.9,28.6,55.0,no,3.81,5.15,4.54
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-008,A,48.406751539838346,42.35,152.3,EN CURVA,0.76,26.9,28.6,55.0,no,3.81,5.15,4.54
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-004 (3550 rpm),B,48.406751539838346,42.35,226.5,EN CURVA,0.82,41.2,44.3,37.3,SÍ,5.97,7.66,9.9
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-005,C,48.406751539838346,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.5,3.9,15.0,no,,0.0,0.0
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-006,C,48.406751539838346,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.5,3.9,15.0,no,,0.0,0.0
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-007,C,48.406751539838346,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.5,3.9,15.0,no,,0.0,0.0
+Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 60 psi,P-009,C,48.406751539838346,42.35,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,3.5,3.9,15.0,no,,0.0,0.0
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-001,A,50.64804503557281,47.95,150.5,EN CURVA,0.748,30.0,31.9,55.0,no,3.95,5.09,4.44
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-003,A,50.64804503557281,47.95,150.5,EN CURVA,0.748,30.0,31.9,55.0,no,3.95,5.09,4.44
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-008,A,50.64804503557281,47.95,150.5,EN CURVA,0.748,30.0,31.9,55.0,no,3.95,5.09,4.44
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-004 (3550 rpm),B,50.64804503557281,47.95,231.8,EN CURVA,0.822,46.6,50.1,37.3,SÍ,6.29,7.83,10.36
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-005,C,50.64804503557281,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,4.0,4.4,15.0,no,,0.0,0.0
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-006,C,50.64804503557281,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,4.0,4.4,15.0,no,,0.0,0.0
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-007,C,50.64804503557281,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,4.0,4.4,15.0,no,,0.0,0.0
+"Caso 6 · Actual SCADA (3 A + P-004 + 4 C) · 67,93 psi",P-009,C,50.64804503557281,47.95,0.0,SIN CAUDAL (no vence el cabezal: retención cerrada),0.0,4.0,4.4,15.0,no,,0.0,0.0
+Caso 6 · Solo grupo A (3 × NK 80-200/201) · 60 psi,P-001,A,54.497219093168326,42.35,227.8,EN CURVA,0.774,44.0,46.8,55.0,no,6.81,7.7,10.01
+Caso 6 · Solo grupo A (3 × NK 80-200/201) · 60 psi,P-003,A,54.497219093168326,42.35,227.8,EN CURVA,0.774,44.0,46.8,55.0,no,6.81,7.7,10.01
+Caso 6 · Solo grupo A (3 × NK 80-200/201) · 60 psi,P-008,A,54.497219093168326,42.35,227.8,EN CURVA,0.774,44.0,46.8,55.0,no,6.81,7.7,10.01
+"Caso 6 · Solo grupo A (3 × NK 80-200/201) · 67,93 psi",P-001,A,56.477815673334945,47.95,227.8,EN CURVA,0.778,48.2,51.2,55.0,no,6.95,7.7,10.01
+"Caso 6 · Solo grupo A (3 × NK 80-200/201) · 67,93 psi",P-003,A,56.477815673334945,47.95,227.8,EN CURVA,0.778,48.2,51.2,55.0,no,6.95,7.7,10.01
+"Caso 6 · Solo grupo A (3 × NK 80-200/201) · 67,93 psi",P-008,A,56.477815673334945,47.95,227.8,EN CURVA,0.778,48.2,51.2,55.0,no,6.95,7.7,10.01
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-001,A,50.446010162930705,42.35,181.3,EN CURVA,0.778,32.5,34.6,55.0,no,4.77,6.13,6.39
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-003,A,50.446010162930705,42.35,181.3,EN CURVA,0.778,32.5,34.6,55.0,no,4.77,6.13,6.39
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-008,A,50.446010162930705,42.35,181.3,EN CURVA,0.778,32.5,34.6,55.0,no,4.77,6.13,6.39
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-005,C,50.446010162930705,42.35,34.9,EN CURVA,0.669,6.4,7.0,15.0,no,4.6,1.18,0.27
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-006,C,50.446010162930705,42.35,34.9,EN CURVA,0.669,6.4,7.0,15.0,no,4.6,1.18,0.27
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-007,C,50.446010162930705,42.35,34.9,EN CURVA,0.669,6.4,7.0,15.0,no,4.6,1.18,0.27
+Caso 6 · Grupo A + 4 NK 40-160/177 · 60 psi,P-009,C,50.446010162930705,42.35,34.9,EN CURVA,0.669,6.4,7.0,15.0,no,4.6,1.18,0.27
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-001,A,52.986477112914386,47.95,185.9,EN CURVA,0.776,37.3,39.6,55.0,no,5.12,6.28,6.71
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-003,A,52.986477112914386,47.95,185.9,EN CURVA,0.776,37.3,39.6,55.0,no,5.12,6.28,6.71
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-008,A,52.986477112914386,47.95,185.9,EN CURVA,0.776,37.3,39.6,55.0,no,5.12,6.28,6.71
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-005,C,52.986477112914386,47.95,31.4,EN CURVA,0.628,6.9,7.6,15.0,no,5.05,1.06,0.22
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-006,C,52.986477112914386,47.95,31.4,EN CURVA,0.628,6.9,7.6,15.0,no,5.05,1.06,0.22
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-007,C,52.986477112914386,47.95,31.4,EN CURVA,0.628,6.9,7.6,15.0,no,5.05,1.06,0.22
+"Caso 6 · Grupo A + 4 NK 40-160/177 · 67,93 psi",P-009,C,52.986477112914386,47.95,31.4,EN CURVA,0.628,6.9,7.6,15.0,no,5.05,1.06,0.22
+Caso 6 · Grupo A + P-004 (3550 rpm) · 60 psi,P-001,A,48.406751539838346,42.35,152.3,EN CURVA,0.76,26.9,28.6,55.0,no,3.81,5.15,4.54
+Caso 6 · Grupo A + P-004 (3550 rpm) · 60 psi,P-003,A,48.406751539838346,42.35,152.3,EN CURVA,0.76,26.9,28.6,55.0,no,3.81,5.15,4.54
+Caso 6 · Grupo A + P-004 (3550 rpm) · 60 psi,P-008,A,48.406751539838346,42.35,152.3,EN CURVA,0.76,26.9,28.6,55.0,no,3.81,5.15,4.54
+Caso 6 · Grupo A + P-004 (3550 rpm) · 60 psi,P-004 (3550 rpm),B,48.406751539838346,42.35,226.5,EN CURVA,0.82,41.2,44.3,37.3,SÍ,5.97,7.66,9.9
+"Caso 6 · Grupo A + P-004 (3550 rpm) · 67,93 psi",P-001,A,50.64804503557281,47.95,150.5,EN CURVA,0.748,30.0,31.9,55.0,no,3.95,5.09,4.44
+"Caso 6 · Grupo A + P-004 (3550 rpm) · 67,93 psi",P-003,A,50.64804503557281,47.95,150.5,EN CURVA,0.748,30.0,31.9,55.0,no,3.95,5.09,4.44
+"Caso 6 · Grupo A + P-004 (3550 rpm) · 67,93 psi",P-008,A,50.64804503557281,47.95,150.5,EN CURVA,0.748,30.0,31.9,55.0,no,3.95,5.09,4.44
+"Caso 6 · Grupo A + P-004 (3550 rpm) · 67,93 psi",P-004 (3550 rpm),B,50.64804503557281,47.95,231.8,EN CURVA,0.822,46.6,50.1,37.3,SÍ,6.29,7.83,10.36
