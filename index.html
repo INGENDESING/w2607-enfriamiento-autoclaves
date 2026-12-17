@@ -38,6 +38,7 @@
         <a href="#evidencia">Evidencia</a>
         <a href="#balance">Balance</a>
         <a href="#equipos">Equipos</a>
+        <a href="#hidraulica">Hidráulica</a>
         <a href="#hallazgos">Hallazgos</a>
         <a href="#cronograma">Cronograma</a>
         <a href="#documentos">Documentos</a>
@@ -57,7 +58,7 @@
             <a class="button button-dark" href="#sistema">Explorar el sistema <span aria-hidden="true">→</span></a>
             <a class="text-link" href="assets/documentos/W2607-PR-INF-001_Rev0.pdf" target="_blank" rel="noopener" aria-label="Leer informe REV0 en una pestaña nueva">Leer informe REV0 <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="status-line"><span class="status-dot" aria-hidden="true"></span><span>Borrador técnico controlado · REV0</span><span class="status-separator" aria-hidden="true">·</span><span>Portal actualizado el <time datetime="2026-11-20">20/11/2026</time></span></p>
+          <p class="status-line"><span class="status-dot" aria-hidden="true"></span><span>Borrador técnico controlado · REV0</span><span class="status-separator" aria-hidden="true">·</span><span>Portal actualizado el <time datetime="2026-12-17">17/12/2026</time></span></p>
         </div>
         <figure class="hero-visual reveal">
           <figcaption class="visual-heading"><span>Arquitectura documentada</span><span>E3PRO · R1</span></figcaption>
@@ -297,6 +298,45 @@
       <p class="reveal small-note">Totales por lado = suma de ramales en paralelo. Para pérdidas se usa el recorrido de una bomba: ramal de descarga de 4" (3,5 m + 16,3 m equivalentes) y ramal de succión de 6" (0,47 m + 1,23 m). <a href="assets/datos/plant3d_longitud_equivalente.csv" download>CSV de longitud equivalente</a> · <a href="assets/datos/plant3d_cantidades_por_lado.csv" download>CSV de cantidades</a>.</p>
     </section>
     <!-- EQUIPOS:FIN -->
+
+    <!-- HIDRAULICA:INICIO (generado por gen_hidraulica_portal.py) -->
+    <section id="hidraulica" class="section section-tinted">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03c · Análisis hidráulico</p>
+          <h2>El cuello de botella está en las ramas, no en la succión.</h2>
+          <p>La red completa se armó desde el modelo 3D de tubería y se resolvió para la condición actual y tres propuestas, de una a diez autoclaves en enfriamiento. Es una estimación de ingeniería, ajustada a una sola lectura del SCADA y todavía sin calibrar con los flujómetros.</p>
+        </div>
+        <div class="hyd-kpis reveal">
+          <article><p class="hyd-num">525 <small>de 683 m³/h</small></p><p>Caudal que entrega hoy la estación con seis autoclaves: -23 % frente al caudal de placa.</p></article>
+          <article><p class="hyd-num">59 m</p><p>Restricción adicional por rama, a caudal de placa, necesaria para explicar la lectura del SCADA. Hay que identificarla midiendo.</p></article>
+          <article><p class="hyd-num">3 × 400 m³/h</p><p>Tres bombas iguales a 50 m con variador: dos en operación y una de respaldo que rota.</p></article>
+          <article><p class="hyd-num">−42 %</p><p>Potencia de bombeo con seis autoclaves al añadir control por rama, entregando el caudal de placa completo.</p></article>
+        </div>
+        <div class="hyd-frame reveal">
+          <iframe src="hidraulica.html?embed=1" title="Diagrama hidráulico animado: condición actual y propuestas" loading="lazy"></iframe>
+        </div>
+        <p class="hyd-actions reveal"><a class="button button-dark" href="hidraulica.html">Abrir el análisis completo <span aria-hidden="true">→</span></a></p>
+        <div class="hyd-cols reveal">
+          <div>
+            <h3 class="subhead">Con seis autoclaves en enfriamiento</h3>
+            <div class="table-scroll"><table class="hyd-table"><thead><tr><th scope="col">Escenario</th><th scope="col">Caudal, m³/h</th><th scope="col">Cobertura</th><th scope="col">Desbalance</th><th scope="col">Potencia, kW</th><th scope="col">Frecuencia, Hz</th></tr></thead><tbody><tr><th scope="row">Actual</th><td>525</td><td>77 %</td><td>1,0 %</td><td>122</td><td>49,0</td></tr><tr><th scope="row">Succión ampliada</th><td>525</td><td>77 %</td><td>1,0 %</td><td>121</td><td>48,8</td></tr><tr><th scope="row">Tres bombas (2 + 1)</th><td>733</td><td>107 %</td><td>5,0 %</td><td>85</td><td>49,3</td></tr><tr><th scope="row">Tres bombas + control</th><td>683</td><td>100 %</td><td>0,1 %</td><td>71</td><td>46,6</td></tr></tbody></table></div>
+            <p class="muted">Cobertura: caudal entregado frente a 113,9 m³/h por intercambiador. Los dos últimos escenarios suponen las ramas rehabilitadas.</p>
+          </div>
+          <div>
+            <h3 class="subhead">Qué dice el modelo</h3>
+            <ul class="hyd-list">
+              <li><strong>Hoy:</strong> P-005 gira sin entregar caudal, P-004 sobrecarga su motor (41 kW en el eje frente a 37,3 kW) y los ramales de descarga de 4" van a 6,0–7,3 m/s.</li>
+              <li><strong>Succión de 20":</strong> baja la velocidad del cabezal de 1,28 a 0,78 m/s y sube el NPSH disponible de P-004 en 1,1 m, pero el caudal no cambia. Es necesaria para las bombas nuevas; sola no corrige el déficit.</li>
+              <li><strong>Tres bombas:</strong> punto esperado de 399 m³/h a 32 m con siete autoclaves y dos bombas. Si la restricción de rama persiste, solo llegan a 92 m³/h por intercambiador: rehabilitar las ramas es requisito.</li>
+              <li><strong>Control:</strong> válvula independiente de presión por intercambiador y variadores gobernados por la presión diferencial de E-004. Cada intercambiador recibe su caudal de placa, de una a diez autoclaves.</li>
+              <li><strong>Bomba de calor (largo plazo):</strong> un módulo de 1000 kW en el retorno caliente entregaría 1 349 kW a 75 °C con 349 kW de compresor y quitaría 14 % de carga a las torres.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- HIDRAULICA:FIN -->
 
     <section id="hallazgos" class="section section-dark">
       <div class="section-shell">

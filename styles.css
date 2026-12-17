@@ -493,3 +493,23 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: now
 .eq-filter.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .eq-filter:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .finding-card.static { cursor: default; }
+
+/* --- HIDRAULICA:INICIO (generado por gen_hidraulica_portal.py) --- */
+.hyd-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-bottom: 34px; }
+.hyd-kpis article { padding: 22px 22px 18px; border: 1px solid var(--line); border-radius: 4px; background: var(--paper-light); }
+.hyd-kpis p { margin: 0; color: var(--muted); font-size: 14px; }
+.hyd-kpis .hyd-num { margin-bottom: 8px; color: var(--ink); font-family: var(--serif); font-size: 34px; line-height: 1.1; white-space: nowrap; }
+.hyd-kpis .hyd-num small { color: var(--muted); font-family: var(--sans); font-size: 14px; }
+.hyd-frame { border: 1px solid var(--line); border-radius: 4px; background: var(--paper); overflow: hidden; }
+.hyd-frame iframe { display: block; width: 100%; height: 1080px; border: 0; }
+.hyd-actions { margin: 22px 0 46px; }
+.hyd-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 42px; }
+.hyd-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.hyd-table th, .hyd-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.hyd-table th:first-child { text-align: left; }
+.hyd-table thead th { color: var(--muted); font-size: 12px; font-weight: 600; }
+.hyd-list { margin: 0; padding-left: 20px; }
+.hyd-list li { margin-bottom: 10px; }
+@media (max-width: 1000px) { .hyd-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hyd-cols { grid-template-columns: 1fr; } .hyd-frame iframe { height: 1180px; } }
+@media (max-width: 560px) { .hyd-kpis { grid-template-columns: 1fr; } .hyd-frame iframe { height: 1320px; } }
+/* --- HIDRAULICA:FIN --- */
