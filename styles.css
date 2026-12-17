@@ -518,6 +518,8 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: now
 .hyd-table small { display: block; margin-top: 3px; color: var(--muted); font-size: 13px; font-weight: 400; }
 .hyd-table tbody th { text-align: left; font-weight: 500; font-size: 14px; color: var(--ink); text-transform: none; letter-spacing: 0; }
 .hyd-table small { text-transform: none; letter-spacing: 0; }
+.hyd-img { display: block; width: 100%; height: auto; margin-bottom: 18px; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.hyd-table .hyd-grp { padding-top: 18px; color: var(--ink); font-family: var(--serif); font-size: 16px; font-weight: 500; }
 .hyd-st { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; white-space: nowrap; }
 .hyd-st i { display: inline-grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; color: #fff; font-size: 11px; font-style: normal; line-height: 1; }
 .hyd-st.ok i { background: #0aac23; } .hyd-st.cr i { background: #dc3c3d; } .hyd-st.av i { background: #fbb315; color: #0b0b0b; }
