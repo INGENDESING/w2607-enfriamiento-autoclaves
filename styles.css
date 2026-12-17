@@ -501,7 +501,7 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: now
 .hyd-kpis .hyd-num { margin-bottom: 8px; color: var(--ink); font-family: var(--serif); font-size: 34px; line-height: 1.1; white-space: nowrap; }
 .hyd-kpis .hyd-num small { color: var(--muted); font-family: var(--sans); font-size: 14px; }
 .hyd-frame { border: 1px solid var(--line); border-radius: 4px; background: var(--paper); overflow: hidden; }
-.hyd-frame iframe { display: block; width: 100%; height: 1080px; border: 0; }
+.hyd-frame iframe { display: block; width: 100%; height: 1190px; border: 0; }
 .hyd-actions { margin: 22px 0 46px; }
 .hyd-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 42px; }
 .hyd-table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -510,6 +510,6 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: now
 .hyd-table thead th { color: var(--muted); font-size: 12px; font-weight: 600; }
 .hyd-list { margin: 0; padding-left: 20px; }
 .hyd-list li { margin-bottom: 10px; }
-@media (max-width: 1000px) { .hyd-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hyd-cols { grid-template-columns: 1fr; } .hyd-frame iframe { height: 1180px; } }
-@media (max-width: 560px) { .hyd-kpis { grid-template-columns: 1fr; } .hyd-frame iframe { height: 1320px; } }
+@media (max-width: 1000px) { .hyd-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hyd-cols { grid-template-columns: 1fr; } .hyd-frame iframe { height: 1290px; } }
+@media (max-width: 560px) { .hyd-kpis { grid-template-columns: 1fr; } .hyd-frame iframe { height: 1440px; } }
 /* --- HIDRAULICA:FIN --- */
